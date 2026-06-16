@@ -8,7 +8,7 @@
 
   <PropertyGroup>
     <PackageId>CompanyVerification.Core</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>Nagare Negishi</Authors>
     <Description>Given a company name and country, returns whether the company is legally active. Includes adapters for New Zealand (NZBN) and Australia (ABR).</Description>
     <Copyright>Copyright (c) Nagare Negishi 2026</Copyright>
@@ -19,6 +19,7 @@
     <RepositoryType>git</RepositoryType>
     <PackageTags>company verification nz au nzbn abr business registry employer employment</PackageTags>
     <PackageReleaseNotes>Initial release.</PackageReleaseNotes>
+    <PackageIcon>icon.png</PackageIcon>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
@@ -26,6 +27,7 @@
 
   <ItemGroup>
     <None Include="../README.md" Pack="true" PackagePath="\" />
+    <None Include="icon.png" Pack="true" PackagePath="\" />
   </ItemGroup>
 
   <ItemGroup>
