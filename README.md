@@ -4,6 +4,14 @@ A small, focused service that answers one question: **given a company name and a
 
 Returns a normalized result regardless of which country's registry the data came from. Each country has its own adapter; adding a new one never requires changes to core logic.
 
+## Demo
+
+A live demo runs at `https://company-verification.onrender.com` (free tier, may take 30–60 seconds to respond after inactivity).
+
+```
+GET https://company-verification.onrender.com/verify?name=spark&country=NZ
+```
+
 ## What "company" means
 
 Built-in adapters return any **registered, active legal entity that can legitimately post jobs**, not just companies in the corporate sense. The New Zealand adapter includes limited companies, government bodies, incorporated societies, charitable trusts, co-operatives, and limited partnerships. Sole traders and unincorporated partnerships are excluded because they have no separate legal identity.

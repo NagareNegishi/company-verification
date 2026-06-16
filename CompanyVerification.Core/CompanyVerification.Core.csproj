@@ -8,7 +8,7 @@
 
   <PropertyGroup>
     <PackageId>CompanyVerification.Core</PackageId>
-    <Version>0.1.0-alpha</Version>
+    <Version>0.1.0</Version>
     <Authors>Nagare Negishi</Authors>
     <Description>Given a company name and country, returns whether the company is legally active. Includes adapters for New Zealand (NZBN) and Australia (ABR).</Description>
     <Copyright>Copyright (c) Nagare Negishi 2026</Copyright>
